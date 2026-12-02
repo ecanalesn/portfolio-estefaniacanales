@@ -628,6 +628,15 @@ ul {
     margin-top: 44px;
 }
 
+/* Con un número impar de proyectos, el último se centra en lugar de dejar un hueco */
+@media (min-width: 601px) {
+    .featured > .card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc((100% - 24px) / 2);
+    }
+}
+
 .card {
     display: flex;
     flex-direction: column;

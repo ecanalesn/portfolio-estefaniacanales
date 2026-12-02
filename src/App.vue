@@ -116,7 +116,7 @@
           <div class="featured">
             <article v-for="(project, i) in t.projects.featured" :key="project.name" class="card card--featured"
                      data-aos="fade-up" :data-aos-delay="i * 100">
-              <a class="card__media" :href="project.demo" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <a class="card__media" :href="project.demo || project.code" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
                 <img :src="project.image" alt="" loading="lazy">
               </a>
               <div class="card__body">
@@ -126,7 +126,7 @@
                   <li v-for="tag in project.tags" :key="tag">{{ tag }}</li>
                 </ul>
                 <div class="card__links">
-                  <a class="link" :href="project.demo" target="_blank" rel="noopener noreferrer">
+                  <a v-if="project.demo" class="link" :href="project.demo" target="_blank" rel="noopener noreferrer">
                     <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> {{ t.projects.demo }}
                     <span class="visually-hidden">{{ project.name }}</span>
                   </a>
@@ -297,11 +297,18 @@ const featuredBase = [
     tags: ['React 19', 'TypeScript', 'Supabase', 'PWA', 'Web Push', 'Vitest']
   },
   {
+    name: 'NuestraDespensa',
+    image: '/images/img11.png',
+    demo: 'https://nuestradespensa.onrender.com/',
+    code: 'https://github.com/ecanalesn/nuestradespensa',
+    tags: ['React 19', 'TypeScript', 'Tailwind CSS 4', 'Supabase', 'PWA', 'IndexedDB', 'OCR']
+  },
+  {
     name: 'Mapa Musical Córdoba',
     image: '/images/img02.png',
     demo: 'https://mapa-musical-cordoba.onrender.com/',
     code: 'https://github.com/ecanalesn/mapa-musical-cordoba',
-    tags: ['Angular 20', 'TypeScript', 'Leaflet', 'GeoJSON', 'API REST']
+    tags: ['Angular 20', 'TypeScript', 'Leaflet', 'GeoJSON', 'API REST', 'Jasmine']
   },
   {
     name: 'SoporteSalud',
@@ -331,8 +338,8 @@ const moreBase = [
 // Habilidades: los nombres propios se comparten; los términos genéricos se traducen
 const skillItemsFor = (es) => ({
   frontend: ['HTML5', 'CSS3 / Sass', 'JavaScript', 'TypeScript', 'Vue 3', 'React', 'Angular', 'Tailwind CSS', 'Bootstrap', 'Leaflet', 'Chart.js'],
-  backend: ['Java', 'Spring Boot', 'PHP', 'Laravel', 'Node.js', 'Python', 'C#', 'Deluge', es ? 'APIs REST' : 'REST APIs'],
-  data: ['MySQL', 'PostgreSQL', 'Oracle', 'SQLite', 'JPA / Hibernate', 'pandas', 'openpyxl', 'ETL', es ? 'Expresiones regulares' : 'Regular expressions', 'n8n', 'PowerShell', 'GeoJSON', es ? 'IA generativa (ChatGPT, Claude, Gemini)' : 'Generative AI (ChatGPT, Claude, Gemini)'],
+  backend: ['Java', 'Spring Boot', 'PHP', 'Laravel', 'Node.js', 'Python', 'C#', 'ASP.NET Core', 'Deluge', es ? 'APIs REST' : 'REST APIs'],
+  data: ['MySQL', 'PostgreSQL', 'Oracle', 'PL/SQL', 'SQLite', 'JPA / Hibernate', 'pandas', 'openpyxl', 'ETL', es ? 'Expresiones regulares' : 'Regular expressions', 'n8n', 'PowerShell', 'GeoJSON', es ? 'IA generativa (ChatGPT, Claude, Gemini)' : 'Generative AI (ChatGPT, Claude, Gemini)'],
   integrations: ['ERP', 'HubSpot', 'Bitrix24', 'Zoho CRM', 'Clientify', 'Holded', 'WooCommerce', 'WordPress', 'Elementor Pro', 'LearnDash', 'AffiliateWP', 'Code Snippets', 'Moodle', 'eXeLearning', 'SCORM', 'H5P', 'Edwiser Bridge', 'Zoho SalesIQ', 'Zoho Flow', 'Zoho Forms', 'Superchat', 'WhatsApp Business', es ? 'Pasarelas de pago' : 'Payment gateways'],
   systems: ['Zoho Desk', 'Freshdesk', 'osTicket', 'Microsoft 365', 'Entra ID (Azure AD)', 'Exchange Online', 'Teams', 'SharePoint', 'OneDrive', es ? 'Hosting y dominios' : 'Hosting & domains', es ? 'Copias de seguridad' : 'Backups', 'Varnish Cache', 'PGP (GnuPG / Kleopatra)'],
   tools: ['Git', 'GitHub Actions', 'Jira', 'Docker', 'Maven', 'JUnit', 'Mockito', 'Jasmine', 'Netlify', 'Render', es ? 'SEO técnico' : 'Technical SEO', 'GA4', 'Google Tag Manager', 'Meta Events', 'Consent Mode v2', 'JSON-LD', 'Core Web Vitals']
@@ -474,7 +481,7 @@ const translations = {
       intro: 'Aplicaciones en producción que puedes probar en directo y cuyo código puedes revisar en GitHub.',
       demo: 'Ver demo',
       code: 'Código',
-      toolsTitle: 'Herramientas propias y automatización',
+      toolsTitle: 'Backend, bases de datos y automatización',
       tools: [
         {
           name: 'Report Automation Toolkit',
@@ -489,12 +496,21 @@ const translations = {
           description: 'Migración a Java de los informes de ventas y previsión de cobros: lectura de CSV de WooCommerce, importes con BigDecimal, validación de divisas y generación del Excel. 56 tests y CI en Linux y Windows.',
           tags: ['Java 21', 'Maven', 'Apache POI', 'OpenCSV', 'JUnit 5', 'GitHub Actions'],
           code: 'https://github.com/ecanalesn/automation-reports-java'
+        },
+        {
+          name: 'SoporteSalud .NET',
+          icon: 'fa-solid fa-database',
+          wide: true,
+          description: 'Versión de SoporteSalud en C# y ASP.NET Core MVC con la lógica de negocio en Oracle: un paquete PL/SQL con procedimientos almacenados para crear, poner en curso, resolver y reabrir tickets, bloqueo optimista, listados paginados con SYS_REFCURSOR y errores propios que la API REST traduce a respuestas RFC 9457. Oracle 23ai en Docker con datos de demostración, tests con xUnit y CI con GitHub Actions.',
+          tags: ['C#', 'ASP.NET Core', '.NET 10', 'Oracle', 'PL/SQL', 'ODP.NET', 'xUnit', 'Docker'],
+          code: 'https://github.com/ecanalesn/soportesalud-net'
         }
       ],
       moreTitle: 'Otros proyectos',
       featured: [
-        { description: 'Agenda de clases para academias, instalable en el móvil: anotaciones de progreso, temporizador, control de pagos y recordatorios por WhatsApp, email y notificaciones push. Supabase con RLS, modo sin conexión y 50 tests.' },
-        { description: 'Web GIS con los conservatorios, escuelas de música y salas de concierto de Córdoba en capas temáticas, búsqueda, filtros y ortofoto del IGN.' },
+        { description: 'Agenda de clases para academias, instalable en el móvil: anotaciones de progreso, temporizador con avisos, control de pagos con clases anuladas, calendario del móvil (.ics) y recordatorios por WhatsApp y notificaciones push. Supabase con RLS, modo sin conexión, 65 tests y demo sin cuenta.' },
+        { description: 'Despensa, lista de la compra y gasto de una casa, compartidos entre varios móviles y usables sin conexión. Escáner de códigos de barras, importación de tickets con OCR y comparación de precios por kilo o litro. Tiene demo sin cuenta.' },
+        { description: 'Web GIS con los conservatorios, escuelas de música y salas de concierto de Córdoba en capas temáticas, búsqueda sin tildes, filtro por estilo y ortofoto del IGN. Análisis funcional con 9 historias de usuario y criterios de aceptación, y plan de pruebas documentado.' },
         { description: 'Gestión de incidencias técnicas para una red de clínicas: SLA por prioridad, panel de indicadores e informe mensual. 63 tests y CI con GitHub Actions.' },
         { description: 'Plataforma de formación musical con catálogo de cursos, matrículas y roles de administrador y estudiante. API REST con autenticación por tokens.' }
       ]
@@ -653,7 +669,7 @@ const translations = {
       intro: 'Live applications you can try out, with source code you can review on GitHub.',
       demo: 'Live demo',
       code: 'Code',
-      toolsTitle: 'Own tools & automation',
+      toolsTitle: 'Backend, databases & automation',
       tools: [
         {
           name: 'Report Automation Toolkit',
@@ -668,12 +684,21 @@ const translations = {
           description: 'Java port of the sales and collections forecast reports: WooCommerce CSV parsing, BigDecimal amounts, currency validation and Excel generation. 56 tests and CI on Linux and Windows.',
           tags: ['Java 21', 'Maven', 'Apache POI', 'OpenCSV', 'JUnit 5', 'GitHub Actions'],
           code: 'https://github.com/ecanalesn/automation-reports-java'
+        },
+        {
+          name: 'SoporteSalud .NET',
+          icon: 'fa-solid fa-database',
+          wide: true,
+          description: 'SoporteSalud rebuilt in C# and ASP.NET Core MVC with the business logic in Oracle: a PL/SQL package with stored procedures to create, start, resolve and reopen tickets, optimistic locking, paginated listings with SYS_REFCURSOR and custom errors that the REST API maps to RFC 9457 responses. Oracle 23ai in Docker with demo data, xUnit tests and CI with GitHub Actions.',
+          tags: ['C#', 'ASP.NET Core', '.NET 10', 'Oracle', 'PL/SQL', 'ODP.NET', 'xUnit', 'Docker'],
+          code: 'https://github.com/ecanalesn/soportesalud-net'
         }
       ],
       moreTitle: 'More projects',
       featured: [
-        { description: 'Class planner for academies, installable on mobile: progress notes, lesson timer, payment tracking and reminders by WhatsApp, email and push notifications. Supabase with RLS, offline mode and 50 tests.' },
-        { description: 'Web GIS with the conservatories, music schools and concert venues of Córdoba in thematic layers, with search, filters and IGN orthophoto.' },
+        { description: 'Class planner for academies, installable on mobile: progress notes, lesson timer with alerts, payment tracking with cancelled lessons, phone calendar export (.ics) and reminders by WhatsApp and push notifications. Supabase with RLS, offline mode, 65 tests and a demo with no account.' },
+        { description: 'Pantry, shopping list and household spending, shared across several phones and usable offline. Barcode scanner, receipt import with OCR and price comparison per kilo or litre. Includes a demo with no account.' },
+        { description: 'Web GIS with the conservatories, music schools and concert venues of Córdoba in thematic layers, accent-insensitive search, style filter and IGN orthophoto. Functional analysis with 9 user stories and acceptance criteria, plus a documented test plan.' },
         { description: 'Technical incident management for a network of clinics: SLAs by priority, KPI dashboard and monthly report. 63 tests and CI with GitHub Actions.' },
         { description: 'Music learning platform with a course catalogue, enrolments and admin and student roles. REST API with token authentication.' }
       ]
