@@ -131,7 +131,7 @@
                     <span class="visually-hidden">{{ project.name }}</span>
                   </a>
                   <a v-if="project.code" class="link" :href="project.code" target="_blank" rel="noopener noreferrer">
-                    <i class="fa-brands fa-github" aria-hidden="true"></i> {{ t.projects.code }}
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> {{ project.codeLabel ? t.projects[project.codeLabel] : t.projects.code }}
                     <span class="visually-hidden">{{ project.name }}</span>
                   </a>
                 </div>
@@ -293,7 +293,8 @@ const featuredBase = [
     name: 'Clavea',
     image: '/images/img01.png',
     demo: 'https://clavea.onrender.com/',
-    code: 'https://github.com/ecanalesn/clavea',
+    code: 'https://github.com/ecanalesn/clavea-presentacion',
+    codeLabel: 'presentation',
     tags: ['React 19', 'TypeScript', 'Supabase', 'PWA', 'Web Push', 'Vitest']
   },
   {
@@ -491,6 +492,7 @@ const translations = {
       intro: 'Aplicaciones en producción que puedes probar en directo y cuyo código puedes revisar en GitHub.',
       demo: 'Ver demo',
       code: 'Código',
+      presentation: 'Ver presentación',
       toolsTitle: 'Backend, bases de datos y automatización',
       tools: [
         {
@@ -684,6 +686,7 @@ const translations = {
       intro: 'Live applications you can try out, with source code you can review on GitHub.',
       demo: 'Live demo',
       code: 'Code',
+      presentation: 'See overview',
       toolsTitle: 'Backend, databases & automation',
       tools: [
         {

@@ -11,13 +11,13 @@
 Portfolio personal de **Estefanía Canales, Full Stack Developer**. Presenta mi perfil, mis proyectos destacados con su demo y su código, mis habilidades agrupadas por áreas y un formulario de contacto. Es una single-page app en Vue 3, bilingüe (español e inglés) y con tema claro y oscuro.
 
 > [!NOTE]
-> Los cuatro proyectos destacados son aplicaciones completas y desplegadas: [Clavea](https://github.com/ecanalesn/clavea) (React, TypeScript y Supabase), [Mapa Musical Córdoba](https://github.com/ecanalesn/mapa-musical-cordoba) (Angular y Leaflet), [SoporteSalud](https://github.com/ecanalesn/soportesalud) (Java y Spring Boot) y [Forma-T](https://github.com/ecanalesn/forma-t) (Laravel y React).
+> Los seis proyectos destacados son aplicaciones completas y desplegadas: [Clavea](https://github.com/ecanalesn/clavea-presentacion) (React, TypeScript y Supabase), [NuestraDespensa](https://github.com/ecanalesn/nuestradespensa) (React, TypeScript y Supabase), [Tu Aula Musical](https://github.com/ecanalesn/tuaulamusical) (Vue 3 y asistente de IA con Gemini), [Mapa Musical Córdoba](https://github.com/ecanalesn/mapa-musical-cordoba) (Angular y Leaflet), [SoporteSalud](https://github.com/ecanalesn/soportesalud) (Java y Spring Boot) y [Forma-T](https://github.com/ecanalesn/forma-t) (Laravel y React).
 
 ## ✨ Características Principales
 - 🧭 **Portada con llamadas a la acción**: presentación, rol, enlaces directos a proyectos y contacto, y redes.
-- 🗂️ **Proyectos destacados**: tarjetas con captura, descripción, tecnologías y enlaces a la demo y al código; el resto de proyectos en una galería secundaria.
-- 💼 **Sobre mí con formación y experiencia**: estudios con centro y fechas, y trayectoria desde 2022 en cuatro áreas (integraciones, automatización, sistemas y soporte), con las herramientas usadas en cada una.
-- 🧩 **Habilidades por áreas**: frontend, backend y APIs, datos y automatización, integraciones y plataformas, sistemas y Microsoft 365, calidad y despliegue, y habilidades profesionales.
+- 🗂️ **Proyectos destacados**: tarjetas con captura, descripción, tecnologías y enlaces a la demo y al código (o a la presentación, si el código es privado); el resto de proyectos en una galería secundaria.
+- 💼 **Sobre mí con formación y experiencia**: estudios con centro y fechas, y trayectoria desde 2022 en seis áreas (desarrollo web, análisis funcional, integraciones, automatización, sistemas y soporte), con las herramientas usadas en cada una.
+- 🧩 **Habilidades por áreas**: frontend, backend y APIs, datos y automatización, integraciones y plataformas, sistemas y Microsoft 365, calidad y despliegue, seguridad y habilidades profesionales.
 - ✉️ **Formulario de contacto**: con Netlify Forms, enviado sin recargar la página y con validación en el idioma activo.
 - 🌗 **Tema claro y oscuro** y 🌍 **español e inglés**, con la preferencia guardada en el navegador.
 - ♿ **Accesibilidad**: enlace para saltar al contenido, foco visible, menú móvil con `aria-expanded` y respeto a `prefers-reduced-motion`.
