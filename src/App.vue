@@ -304,6 +304,13 @@ const featuredBase = [
     tags: ['React 19', 'TypeScript', 'Tailwind CSS 4', 'Supabase', 'PWA', 'IndexedDB', 'OCR']
   },
   {
+    name: 'Tu Aula Musical',
+    image: '/images/img05.png',
+    demo: 'https://tuaulamusical.com',
+    code: 'https://github.com/ecanalesn/tuaulamusical',
+    tags: ['Vue 3', 'Gemini API', 'Netlify Functions', 'GA4', 'GTM', 'SEO']
+  },
+  {
     name: 'Mapa Musical Córdoba',
     image: '/images/img02.png',
     demo: 'https://mapa-musical-cordoba.onrender.com/',
@@ -327,7 +334,6 @@ const featuredBase = [
 ]
 
 const moreBase = [
-  { name: 'Tu Aula Musical', image: '/images/img05.png', url: 'https://tuaulamusical.com', tech: 'Vue 3 · SEO · GA4' },
   { name: 'Roomio', image: '/images/img06.png', url: 'https://landingroomio.netlify.app/', tech: 'React' },
   { name: 'Footlily', image: '/images/img07.png', url: 'https://footlily.netlify.app/', tech: 'React' },
   { name: 'PasapalabraDaw', image: '/images/img08.png', url: 'https://pasapalabradaw.netlify.app/', tech: 'JavaScript' },
@@ -337,12 +343,13 @@ const moreBase = [
 
 // Habilidades: los nombres propios se comparten; los términos genéricos se traducen
 const skillItemsFor = (es) => ({
-  frontend: ['HTML5', 'CSS3 / Sass', 'JavaScript', 'TypeScript', 'Vue 3', 'React', 'Angular', 'Tailwind CSS', 'Bootstrap', 'Leaflet', 'Chart.js'],
-  backend: ['Java', 'Spring Boot', 'PHP', 'Laravel', 'Node.js', 'Python', 'C#', 'ASP.NET Core', 'Deluge', es ? 'APIs REST' : 'REST APIs'],
-  data: ['MySQL', 'PostgreSQL', 'Oracle', 'PL/SQL', 'SQLite', 'JPA / Hibernate', 'pandas', 'openpyxl', 'ETL', es ? 'Expresiones regulares' : 'Regular expressions', 'n8n', 'PowerShell', 'GeoJSON', es ? 'IA generativa (ChatGPT, Claude, Gemini)' : 'Generative AI (ChatGPT, Claude, Gemini)'],
+  frontend: ['HTML5', 'CSS3 / Sass', 'JavaScript', 'TypeScript', 'Vue 3', 'React', 'Next.js', 'Angular', 'Tailwind CSS', 'Bootstrap', 'Leaflet', 'Chart.js', 'PWA', 'Web Push', 'IndexedDB'],
+  backend: ['Java', 'Spring Boot', 'PHP', 'Laravel', 'Node.js', 'Python', 'C#', 'ASP.NET Core', 'Deluge', 'Netlify Functions', es ? 'APIs REST' : 'REST APIs'],
+  data: ['MySQL', 'PostgreSQL', 'Supabase', 'Oracle', 'PL/SQL', 'SQLite', 'JPA / Hibernate', 'pandas', 'openpyxl', 'ETL', es ? 'Expresiones regulares' : 'Regular expressions', 'n8n', 'PowerShell', 'GeoJSON', es ? 'IA generativa (ChatGPT, Claude, Gemini)' : 'Generative AI (ChatGPT, Claude, Gemini)', es ? 'API de Gemini' : 'Gemini API'],
   integrations: ['ERP', 'HubSpot', 'Bitrix24', 'Zoho CRM', 'Clientify', 'Holded', 'WooCommerce', 'WordPress', 'Elementor Pro', 'LearnDash', 'AffiliateWP', 'Code Snippets', 'Moodle', 'eXeLearning', 'SCORM', 'H5P', 'Edwiser Bridge', 'Zoho SalesIQ', 'Zoho Flow', 'Zoho Forms', 'Superchat', 'WhatsApp Business', es ? 'Pasarelas de pago' : 'Payment gateways'],
-  systems: ['Zoho Desk', 'Freshdesk', 'osTicket', 'Microsoft 365', 'Entra ID (Azure AD)', 'Exchange Online', 'Teams', 'SharePoint', 'OneDrive', es ? 'Hosting y dominios' : 'Hosting & domains', es ? 'Copias de seguridad' : 'Backups', 'Varnish Cache', 'PGP (GnuPG / Kleopatra)'],
-  tools: ['Git', 'GitHub Actions', 'Jira', 'Docker', 'Maven', 'JUnit', 'Mockito', 'Jasmine', 'Netlify', 'Render', es ? 'SEO técnico' : 'Technical SEO', 'GA4', 'Google Tag Manager', 'Meta Events', 'Consent Mode v2', 'JSON-LD', 'Core Web Vitals']
+  systems: ['Zoho Desk', 'Freshdesk', 'osTicket', 'Microsoft 365', 'Entra ID (Azure AD)', 'Exchange Online', 'Teams', 'SharePoint', 'OneDrive', es ? 'Hosting y dominios' : 'Hosting & domains', es ? 'Copias de seguridad' : 'Backups', 'Varnish Cache'],
+  tools: ['Git', 'GitHub Actions', 'Jira', 'Docker', 'Maven', 'JUnit', 'Mockito', 'Jasmine', 'Vitest', 'xUnit', 'Netlify', 'Vercel', 'Render', es ? 'SEO técnico' : 'Technical SEO', 'GA4', 'Google Tag Manager', 'Meta Events', 'JSON-LD', 'Core Web Vitals'],
+  security: [es ? 'Autenticación y autorización' : 'Authentication & authorization', 'Supabase Auth', 'Laravel Sanctum', 'Row Level Security (RLS)', es ? 'Permisos por rol' : 'Role-based access control', es ? 'Mínimo privilegio' : 'Least privilege', es ? 'Gestión de credenciales y claves API' : 'Credential & API key management', 'Entra ID', 'PGP (GnuPG / Kleopatra)', 'Consent Mode v2']
 })
 const skillsEs = skillItemsFor(true)
 const skillsEn = skillItemsFor(false)
@@ -351,9 +358,9 @@ const skillsEn = skillItemsFor(false)
 const expTools = {
   integration: ['WooCommerce', 'Holded', 'Zoho CRM', 'Zoho SalesIQ', 'ChatGPT', 'Deluge', 'Moodle', 'Edwiser Bridge', 'Superchat', 'BBVA Consumer Finance', 'GnuPG / Kleopatra'],
   analysis: ['Jira', 'Scrum', 'Claude', 'Gemini'],
-  web: ['Vue 3', 'Vue Router', 'WordPress', 'Elementor Pro', 'LearnDash', 'WooCommerce', 'PHP', 'AffiliateWP', 'Code Snippets', 'GA4', 'Google Tag Manager', 'Meta Events', 'Consent Mode v2', 'JSON-LD', 'Core Web Vitals', 'Netlify Forms'],
-  automation: ['Python', 'pandas', 'openpyxl', 'Excel', 'Regex', 'Zoho Flow', 'n8n', 'PowerShell'],
-  systems: ['Microsoft 365', 'Entra ID', 'Exchange Online', 'Teams', 'SharePoint', 'OneDrive'],
+  web: ['Vue 3', 'Vue Router', 'Next.js', 'Supabase Auth', 'Vercel', 'Gemini API', 'Netlify Functions', 'WordPress', 'Elementor Pro', 'LearnDash', 'WooCommerce', 'PHP', 'AffiliateWP', 'Code Snippets', 'GA4', 'Google Tag Manager', 'Meta Events', 'Consent Mode v2', 'JSON-LD', 'Core Web Vitals', 'Netlify Forms'],
+  automation: ['Python', 'pandas', 'openpyxl', 'PostgreSQL', 'Excel', 'Regex', 'Zoho Flow', 'n8n', 'PowerShell'],
+  systems: ['Microsoft 365', 'Entra ID', 'Exchange Online', 'Teams', 'SharePoint', 'OneDrive', 'PostgreSQL', 'Row Level Security'],
   support: ['ERP', 'Bitrix24', 'Zoho Desk', 'Freshdesk', 'osTicket', 'Varnish Cache']
 }
 
@@ -378,14 +385,14 @@ const translations = {
       availability: 'Abierta a oportunidades 100 % remoto',
       role: 'Full Stack Developer · Analista Técnico Funcional',
       focus: 'Integración de sistemas · Automatización · Desarrollo web',
-      lead: 'Desarrollo aplicaciones web completas, de la base de datos a la interfaz, con Java/Spring Boot, PHP/Laravel, Angular, React y Vue, e integro y automatizo los sistemas de negocio. Priorizo el rendimiento, la accesibilidad y la fiabilidad en producción.',
+      lead: 'Desarrollo aplicaciones web completas, de la base de datos a la interfaz, con Java/Spring Boot, PHP/Laravel, Angular, React, Next.js y Vue, e integro y automatizo los sistemas de negocio. Priorizo el rendimiento, la accesibilidad y la fiabilidad en producción.',
       ctaProjects: 'Ver proyectos',
       ctaContact: 'Contactar'
     },
     about: {
       title: 'Sobre mí',
       paragraphs: [
-        'Soy Full Stack Developer y Analista Técnico Funcional, especializada en integración de sistemas y automatización de procesos, y Técnico Superior en Desarrollo de Aplicaciones Web. Llevo años creando y manteniendo webs con SEO técnico y analítica, y desde 2022 he trabajado en proyectos de los sectores de formación y sanidad: integración de plataformas mediante APIs, automatización de procesos y datos, administración de Microsoft 365, implantación de CRM, ERP y sistemas de tickets, y soporte de aplicaciones.',
+        'Soy Full Stack Developer y Analista Técnico Funcional, especializada en integración de sistemas y automatización de procesos, y Técnico Superior en Desarrollo de Aplicaciones Web. Llevo años creando y manteniendo webs con SEO técnico y analítica, y desde 2022 he trabajado en proyectos de los sectores de formación y sanidad: integración de plataformas mediante APIs, automatización de procesos y datos, administración de Microsoft 365, implantación de CRM, ERP y sistemas de tickets, soporte de aplicaciones y desarrollo de aplicaciones internas con Next.js y Supabase.',
         'Mi objetivo es que los sistemas compartan un mismo dato, que las tareas manuales se conviertan en procesos automáticos y que las incidencias se resuelvan desde su origen para que no vuelvan a repetirse.',
         'Antes de centrarme en la tecnología trabajé en docencia y en coordinación de formación: era el nexo con empresas del sector STEM para la formación de sus empleados, detectaba sus necesidades formativas y elaboraba su plan anual, diseñaba cursos e itinerarios e-learning con eXeLearning, SCORM y H5P, administraba Moodle, elaboraba KPIs de participación y finalización y realizaba el seguimiento del alumnado con HubSpot. También desempeñé funciones de administración: contabilidad, emisión de presupuestos y facturas en Holded, nóminas, contratos, control horario, reducción de costes y diseño de embudos de venta y campañas de email marketing en Clientify. Esta trayectoria me permite entender a fondo los procesos de negocio que automatizo y comunicar lo técnico con claridad a perfiles no técnicos.'
       ],
@@ -397,7 +404,8 @@ const translations = {
           icon: 'fa-solid fa-globe',
           wide: true,
           items: [
-            'Diseñar, desarrollar y mantener la web de mi proyecto personal de clases particulares de música: SPA con Vue 3 y Vue Router, responsive y accesible, centrada en la experiencia de usuario y la captación de alumnado.',
+            'Diseñar, desarrollar y mantener la web de mi proyecto personal de clases particulares de música: SPA con Vue 3 y Vue Router, responsive y accesible, centrada en la experiencia de usuario y la captación de alumnado, con un asistente de IA integrado con la API de Gemini mediante Netlify Functions que resuelve dudas, deriva a WhatsApp y mide su embudo en GA4.',
+            'Implantar la autenticación en servidor con Supabase SSR y middleware de Next.js en una aplicación interna con Next.js 14 y TypeScript, y desbloquear su despliegue en Vercel.',
             'Desarrollar a medida en WordPress y WooCommerce con PHP: plugin propio para la venta multidivisa, reglas en mu-plugins y funcionalidades con Code Snippets (precios y moneda por país, métodos de pago por producto).',
             'Implantar AffiliateWP para el programa de afiliados, con desarrollo a medida en PHP.',
             'Mantener las webs de una escuela online: España con WordPress y Elementor Pro, y Latinoamérica con LearnDash.',
@@ -440,7 +448,8 @@ const translations = {
           items: [
             'Automatizar con Python y Excel los informes para dirección: previsión de ingresos a plazos a doce meses, ventas semanales e impagos por formación, edición y plataforma (España y Latinoamérica), con multimoneda, lógica incremental y reanudable y salida en Excel con formato.',
             'Diseñar y mantener procesos ETL multitienda y multidivisa, con clasificación de productos por expresiones regulares para informes por categoría.',
-            'Automatizar procesos con Zoho Flow y n8n, como los avisos de impago por email, y tareas de mantenimiento con PowerShell.'
+            'Automatizar procesos con Zoho Flow y n8n, como los avisos de impago por email, y tareas de mantenimiento con PowerShell.',
+            'Auditar la calidad de cerca de 500 registros entre base de datos y Excel, localizar 49 incidencias de integridad y generar con Python (openpyxl) una tabla de validación para normalizar más de 170 variantes de valores en un catálogo único.'
           ],
           tools: expTools.automation,
           link: { label: 'Ver versión anonimizada en GitHub', url: 'https://github.com/ecanalesn/automation-reports' }
@@ -451,6 +460,7 @@ const translations = {
           items: [
             'Administrar Microsoft 365: usuarios y grupos en Entra ID, altas y bajas, permisos, acceso a aplicaciones e inventario de licencias.',
             'Gestionar Exchange Online, Teams, SharePoint y OneDrive, definiendo los permisos por nivel de acceso.',
+            'Auditar las políticas de Row Level Security de PostgreSQL, corregir una escalada de privilegios e implantar permisos por rol.',
             'Gestionar el hosting y los dominios corporativos, las copias de seguridad y los entornos de producción y pruebas.'
           ],
           tools: expTools.systems
@@ -508,8 +518,9 @@ const translations = {
       ],
       moreTitle: 'Otros proyectos',
       featured: [
-        { description: 'Agenda de clases para academias, instalable en el móvil: anotaciones de progreso, temporizador con avisos, control de pagos con clases anuladas, calendario del móvil (.ics) y recordatorios por WhatsApp y notificaciones push. Supabase con RLS, modo sin conexión, 65 tests y demo sin cuenta.' },
+        { description: 'Agenda de clases para academias, instalable en el móvil: anotaciones de progreso con gráfica mensual, temporizador con avisos, control de pagos con clases anuladas y festivos, y una cuenta de solo lectura para cada alumno/a o su familia, con notificaciones push 24 h y 1 h antes de cada clase. Supabase con RLS, modo sin conexión, 82 tests y demo sin cuenta.' },
         { description: 'Despensa, lista de la compra y gasto de una casa, compartidos entre varios móviles y usables sin conexión. Escáner de códigos de barras, importación de tickets con OCR y comparación de precios por kilo o litro. Tiene demo sin cuenta.' },
+        { description: 'Web de mis clases particulares de música en Córdoba, con un asistente de IA hecho con Gemini que responde dudas sobre clases, precios y horarios y, cuando detecta interés, lleva a WhatsApp. La clave de la API queda en una Netlify Function y los precios se leen de los mismos JSON que la web. Embudo del chat medido en GA4, Consent Mode v2 y SEO con páginas prerenderizadas.' },
         { description: 'Web GIS con los conservatorios, escuelas de música y salas de concierto de Córdoba en capas temáticas, búsqueda sin tildes, filtro por estilo y ortofoto del IGN. Análisis funcional con 9 historias de usuario y criterios de aceptación, y plan de pruebas documentado.' },
         { description: 'Gestión de incidencias técnicas para una red de clínicas: SLA por prioridad, panel de indicadores e informe mensual. 63 tests y CI con GitHub Actions.' },
         { description: 'Plataforma de formación musical con catálogo de cursos, matrículas y roles de administrador y estudiante. API REST con autenticación por tokens.' }
@@ -524,6 +535,7 @@ const translations = {
         { title: 'CRM, ERP e integraciones', icon: 'fa-solid fa-diagram-project', items: skillsEs.integrations },
         { title: 'Service desk y sistemas', icon: 'fa-solid fa-server', items: skillsEs.systems },
         { title: 'Calidad, despliegue y web', icon: 'fa-solid fa-gears', items: skillsEs.tools },
+        { title: 'Seguridad', icon: 'fa-solid fa-shield-halved', wide: true, items: skillsEs.security },
         { title: 'Profesionales', icon: 'fa-solid fa-people-group', wide: true, items: ['Análisis funcional', 'Toma de requisitos', 'Historias de usuario', 'Criterios de aceptación', 'Pruebas funcionales', 'Gestión de proyectos', 'Estudios de viabilidad', 'Implantación de herramientas', 'Tests A/B', 'Análisis de causa raíz', 'Coordinación de equipos', 'Informes para dirección', 'Reducción de costes', 'Documentación técnica', 'Formación a usuarios', 'Mejora de procesos', 'Comunicación', 'Scrum y Kanban', 'Planes de formación', 'Diseño instruccional'] }
       ]
     },
@@ -566,14 +578,14 @@ const translations = {
       availability: 'Open to 100% remote roles',
       role: 'Full Stack Developer · Technical Functional Analyst',
       focus: 'Systems integration · Automation · Web development',
-      lead: 'I build complete web applications, from the database to the interface, with Java/Spring Boot, PHP/Laravel, Angular, React and Vue. I also integrate and automate business systems. I prioritise performance, accessibility and reliability in production.',
+      lead: 'I build complete web applications, from the database to the interface, with Java/Spring Boot, PHP/Laravel, Angular, React, Next.js and Vue. I also integrate and automate business systems. I prioritise performance, accessibility and reliability in production.',
       ctaProjects: 'See projects',
       ctaContact: 'Get in touch'
     },
     about: {
       title: 'About me',
       paragraphs: [
-        "I'm a Full Stack Developer and Technical Functional Analyst specialising in systems integration and process automation, with a Higher Technician degree in Web Application Development. I have been building and maintaining websites with technical SEO and analytics for years, and since 2022 I have worked on projects in the education and healthcare sectors: platform integration through APIs, process and data automation, Microsoft 365 administration, CRM, ERP and ticketing system rollouts, and application support.",
+        "I'm a Full Stack Developer and Technical Functional Analyst specialising in systems integration and process automation, with a Higher Technician degree in Web Application Development. I have been building and maintaining websites with technical SEO and analytics for years, and since 2022 I have worked on projects in the education and healthcare sectors: platform integration through APIs, process and data automation, Microsoft 365 administration, CRM, ERP and ticketing system rollouts, application support and internal application development with Next.js and Supabase.",
         "My goal is for systems to share the same data, for manual tasks to become automated processes, and for incidents to be solved at their root so they don't happen again.",
         'Before focusing on technology I worked in teaching and as a training coordinator: I was the link with STEM-sector companies for their employees’ training, identified their training needs and drew up their annual plans, designed e-learning courses and learning paths with eXeLearning, SCORM and H5P, administered Moodle, produced participation and completion KPIs and tracked students with HubSpot. I also handled administrative duties: accounting, issuing quotes and invoices in Holded, payroll, contracts, time tracking, cost reduction and designing sales funnels and email marketing campaigns in Clientify. This background gives me a deep understanding of the business processes I automate and helps me communicate technical matters clearly to non-technical audiences.'
       ],
@@ -585,7 +597,8 @@ const translations = {
           icon: 'fa-solid fa-globe',
           wide: true,
           items: [
-            'Design, build and maintain the website of my personal private music lessons project: a Vue 3 and Vue Router SPA, responsive and accessible, focused on user experience and student acquisition.',
+            'Design, build and maintain the website of my personal private music lessons project: a Vue 3 and Vue Router SPA, responsive and accessible, focused on user experience and student acquisition, with an AI assistant built on the Gemini API through Netlify Functions that answers questions, hands off to WhatsApp and measures its funnel in GA4.',
+            'Implement server-side authentication with Supabase SSR and Next.js middleware in an internal Next.js 14 and TypeScript application, and unblock its deployment on Vercel.',
             'Develop custom WordPress and WooCommerce features in PHP: an in-house plugin for multi-currency sales, rules in mu-plugins and features with Code Snippets (prices and currency by country, payment methods by product).',
             'Roll out AffiliateWP for the affiliate programme, with custom PHP development.',
             'Maintain the websites of an online school: Spain with WordPress and Elementor Pro, and Latin America with LearnDash.',
@@ -628,7 +641,8 @@ const translations = {
           items: [
             'Automate management reports with Python and Excel: twelve-month instalment revenue forecast, weekly sales and missed payments by course, edition and platform (Spain and Latin America), multi-currency, with incremental, resumable logic and formatted Excel output.',
             'Design and maintain multi-store, multi-currency ETL processes with regex-based product classification for category reports.',
-            'Automate processes with Zoho Flow and n8n, such as missed-payment email alerts, and maintenance tasks with PowerShell.'
+            'Automate processes with Zoho Flow and n8n, such as missed-payment email alerts, and maintenance tasks with PowerShell.',
+            'Audit the quality of nearly 500 records across a database and Excel, locate 49 integrity issues and generate a validation table with Python (openpyxl) to normalise more than 170 value variants into a single catalogue.'
           ],
           tools: expTools.automation,
           link: { label: 'See the anonymised version on GitHub', url: 'https://github.com/ecanalesn/automation-reports' }
@@ -639,6 +653,7 @@ const translations = {
           items: [
             'Administer Microsoft 365: Entra ID users and groups, onboarding and offboarding, permissions, app access and licence inventory.',
             'Manage Exchange Online, Teams, SharePoint and OneDrive, defining permissions by access level.',
+            'Audit PostgreSQL Row Level Security policies, fix a privilege escalation and implement role-based permissions.',
             'Manage corporate hosting and domains, backups, and production and test environments.'
           ],
           tools: expTools.systems
@@ -696,8 +711,9 @@ const translations = {
       ],
       moreTitle: 'More projects',
       featured: [
-        { description: 'Class planner for academies, installable on mobile: progress notes, lesson timer with alerts, payment tracking with cancelled lessons, phone calendar export (.ics) and reminders by WhatsApp and push notifications. Supabase with RLS, offline mode, 65 tests and a demo with no account.' },
+        { description: 'Class planner for academies, installable on mobile: progress notes with a monthly chart, lesson timer with alerts, payment tracking with cancelled lessons and holidays, and a read-only account for each student or their family, with push notifications 24 h and 1 h before every lesson. Supabase with RLS, offline mode, 82 tests and a demo with no account.' },
         { description: 'Pantry, shopping list and household spending, shared across several phones and usable offline. Barcode scanner, receipt import with OCR and price comparison per kilo or litre. Includes a demo with no account.' },
+        { description: 'Website for my private music lessons in Córdoba, with a Gemini-powered AI assistant that answers questions about lessons, prices and availability and, when it detects interest, hands off to WhatsApp. The API key stays in a Netlify Function and prices are read from the same JSON files as the site. Chat funnel measured in GA4, Consent Mode v2 and SEO with prerendered pages.' },
         { description: 'Web GIS with the conservatories, music schools and concert venues of Córdoba in thematic layers, accent-insensitive search, style filter and IGN orthophoto. Functional analysis with 9 user stories and acceptance criteria, plus a documented test plan.' },
         { description: 'Technical incident management for a network of clinics: SLAs by priority, KPI dashboard and monthly report. 63 tests and CI with GitHub Actions.' },
         { description: 'Music learning platform with a course catalogue, enrolments and admin and student roles. REST API with token authentication.' }
@@ -712,6 +728,7 @@ const translations = {
         { title: 'CRM, ERP & integrations', icon: 'fa-solid fa-diagram-project', items: skillsEn.integrations },
         { title: 'Service desk & systems', icon: 'fa-solid fa-server', items: skillsEn.systems },
         { title: 'Quality, deployment & web', icon: 'fa-solid fa-gears', items: skillsEn.tools },
+        { title: 'Security', icon: 'fa-solid fa-shield-halved', wide: true, items: skillsEn.security },
         { title: 'Professional', icon: 'fa-solid fa-people-group', wide: true, items: ['Functional analysis', 'Requirements gathering', 'User stories', 'Acceptance criteria', 'Functional testing', 'Project management', 'Feasibility studies', 'Tool implementation', 'A/B testing', 'Root cause analysis', 'Team coordination', 'Management reporting', 'Cost reduction', 'Technical documentation', 'User training', 'Process improvement', 'Communication', 'Scrum & Kanban', 'Training plans', 'Instructional design'] }
       ]
     },
